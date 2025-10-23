@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/kontakt.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">A:VNS</a>
+      </div>
+      <nav>
+        <ul>
+          <li class="dropdown">
+            <a href="#">Kom igang</a>
+
+            <ul class="dropdown-menu">
+              <li><a href="Introduktion.html">Introduktion</a></li>
+              <li><a href="Dinvenligeguide.html">Guide</a></li>
+              <li><a href="overbrug.html">Overbrug</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="Anmeldese.html">Anmeldelse</a>
+          </li>
+          <li>
+            <a href="Kontakt.html">Kontakt</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <img src="images/organisk.form.png" alt="organisk form" class="billedehøjre" />
+      <section class="formel">
+        <h1 class="h1">
+          <span>Kontakt</span>
+          <span class="mig">mig</span>
+        </h1>
+        <h2 class="sådan">Sådan kontakter du mig</h2>
+        <img src="images/organisk.form.png" alt="organisk form" class="billedevenstre" />
+
+        <p class="udfyld">Udfyld kontaktformularen nedenfor og under besked skal du beskrive det spørgsmål el. henvendelse du har ang. min side eller kunstig intelligens.</p>
+      </section>
+      <section class="formular">
+        <div class="form-container">
+          <form id="kontaktFormular">
+            <label for="navn" class="visually-hidden">Navn</label>
+            <input type="text" id="navn" name="navn" placeholder="Navn" required />
+
+            <label for="email" class="visually-hidden">Email</label>
+            <input type="email" id="email" name="email" placeholder="Email" required />
+
+            <label for="besked" class="visually-hidden">Besked</label>
+            <textarea id="besked" name="besked" placeholder="Besked" rows="10" required></textarea>
+
+            <button type="submit">Send</button>
+          </form>
+
+          <p id="succesBesked" style="display: none; text-align: center; padding: 15px; background-color: #e8f5e9">Tak for din besked! Jeg henvender mig tilbage så snart jeg kan og tak for din tålmodighed!</p>
+        </div>
+      </section>
+    </main>
+    <script src="js/script.js"></script>
+    <section class="border">
+      <img src="images/organisk.form.png" alt="organisk form" class="organiskbillede" />
+    </section>
+    <footer class="footer">Copyright © 2025 A:VNS</footer>
+  </body>
+</html>

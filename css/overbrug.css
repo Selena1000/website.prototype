@@ -1,0 +1,168 @@
+.section1 {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1.5px solid black;
+  width: 75%;
+}
+.overbrug-h2 {
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay", serif;
+  font-size: 40px;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.overbrug-text {
+  width: 60%;
+
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.section2 {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 10px;
+}
+.cursive {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 30px;
+  font-family: "ruwudu", serif;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.tekstbox {
+  width: 40%;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.section3 {
+  width: 80%;
+  position: relative;
+  margin: auto;
+}
+.grid3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 80px;
+  margin: auto;
+  padding-left: 5em;
+  padding-bottom: 2em;
+}
+.liste1,
+.liste2,
+.liste3 {
+  text-align: left;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 550;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  width: 80%;
+  margin-bottom: 0;
+}
+.liste1tekst,
+.liste2tekst,
+.liste3tekst {
+  text-align: left;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  width: 80%;
+  margin-top: 0;
+}
+.grid-4 {
+  display: grid;
+  grid-template-columns: 0.3fr 0.3fr 0.3fr 0.3fr;
+  margin: 0 auto;
+  gap: 1px;
+  padding-bottom: 2em;
+}
+.mmf,
+.mmf2,
+.mmf3,
+.mmf4 {
+  max-width: 70%;
+  height: auto;
+  display: block;
+  border-radius: 1em;
+  max-height: 200px;
+  box-shadow: 0px 0px 68px 5px #998872;
+  margin: auto;
+  margin-bottom: 2em;
+}
+.mmf {
+  margin-left: 8em;
+}
+.mmf2 {
+  margin-left: 5em;
+}
+.mmf3 {
+  margin-right: 4em;
+}
+.mmf4 {
+  margin-right: 10em;
+}
+.footerbillede {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  height: auto;
+  z-index: 1;
+  transform: translate(50%, 40%);
+}
+
+@media screen and (max-width: 768px) {
+  /* === 1. Overordnede Sektioner og Tekstcontainere === */
+
+  .header {
+    padding: 10px 20px;
+  }
+
+  nav {
+    z-index: 100;
+  }
+  nav ul {
+    gap: 20px;
+  }
+  nav ul li a {
+    font-size: 18px;
+  }
+  .logo a {
+    font-size: 30px;
+  }
+}

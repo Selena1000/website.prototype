@@ -1,0 +1,350 @@
+.dinintro {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1.5px solid black;
+  width: 75%;
+}
+.h2 {
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay", serif;
+  font-size: 40px;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0.5em;
+}
+.verden {
+  width: 75%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.section2 {
+  position: relative;
+  text-align: center;
+  border-bottom: 1.5px solid black;
+  width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 20px;
+  padding-bottom: 35px;
+}
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  text-align: center;
+}
+.hvad {
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay";
+  font-size: 24px;
+  text-align: center;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.p {
+  width: 75%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.aihjerne {
+  text-align: center;
+}
+.aihjerne2 {
+  max-width: 100%;
+  height: auto;
+  width: auto;
+  display: block;
+  border-radius: 5em;
+  max-height: 270px;
+  margin-left: 5em;
+}
+.section3 {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1.5px solid black;
+  width: 75%;
+}
+.bruges {
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay", serif;
+  font-size: 24px;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.styrke {
+  width: 67%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ansvar {
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay", serif;
+  font-size: 24px;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.værktøj {
+  width: 60%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 1em;
+}
+.section4 {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+}
+.grid1 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  max-width: 73%;
+  margin: 0 auto;
+  padding-bottom: 3em;
+}
+.maintekst1 {
+  width: 85%;
+  margin-left: 3em;
+}
+.ensidigt1 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+.ensidigt2 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+
+.eks1 {
+  border: solid black;
+  text-align: center;
+  margin-bottom: auto;
+  margin-top: auto;
+
+  margin-right: 5em;
+}
+.eksempel1,
+.content1 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  text-align: center;
+}
+.grid2 {
+  display: grid;
+
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  max-width: 73%;
+  margin: 0 auto;
+  padding-bottom: 3em;
+}
+.maintekst2 {
+  margin-left: 3em;
+}
+.eks2 {
+  border: solid black;
+  text-align: center;
+  margin-bottom: auto;
+  margin-top: auto;
+  margin-left: 3.5em;
+}
+.eksempel2,
+.content2 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  text-align: center;
+}
+.priv {
+  font-family: "ruwudu";
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+.priv2 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  width: 85%;
+}
+.grid3 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  max-width: 73%;
+  margin: 0 auto;
+  padding-bottom: 3em;
+}
+.maintekst3 {
+  width: 85%;
+  margin-left: 3em;
+}
+.gennemsigt1 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+.gennemsigt2 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+.eks3 {
+  border: solid black;
+  text-align: center;
+  margin-bottom: auto;
+  margin-top: auto;
+
+  margin-right: 5em;
+}
+.eksempel3,
+.content3 {
+  font-family: "ruwudu";
+  font-size: 18px;
+  text-align: left;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  text-align: center;
+}
+
+.footerbillede {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  height: auto;
+  z-index: 1;
+  transform: translate(30%, 30%);
+}
+
+@media screen and (max-width: 768px) {
+  /* === 1. Overordnede Sektioner og Tekstcontainere === */
+
+  .header {
+    padding: 10px 20px;
+  }
+  nav {
+    z-index: 100;
+  }
+  nav ul {
+    gap: 20px;
+  }
+  nav ul li a {
+    font-size: 18px;
+  }
+  .logo a {
+    font-size: 30px;
+  }
+  .h2 {
+    color: black;
+    text-decoration: none;
+    font-family: "ruigslay", serif;
+    font-size: 25px;
+    text-align: center;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .dinintro {
+    position: relative;
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1.5px solid black;
+    width: 90%;
+  }
+  .section2 {
+    position: relative;
+    text-align: center;
+    border-bottom: 1.5px solid black;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .grid_1-1 {
+    grid-template-columns: 1fr;
+  }
+  .aihjerne2 {
+    max-height: 200px;
+    margin-left: 3em;
+    display: block;
+  }
+  .styrke {
+    width: 90%;
+  }
+}

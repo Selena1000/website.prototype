@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  /* padding-right: 50px;
+  padding-left: 50px; */
+  overflow-x: hidden;
+  background: linear-gradient(#cfc9b3, #ffff, #ffff, #cfc9b3);
+  /* height: 100; */
+}
+.header {
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+.logo a {
+  font-size: 35px;
+  font-weight: 400;
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay", serif;
+  line-height: 50px;
+  text-shadow: 0px 10px 10px #674f30;
+}
+/* navigation funktion herfra */
+nav {
+  z-index: 100; /* z-index giver højeste prioritet, så det valgte element ligger over- eller under alt indhold*/
+  margin-right: 7em;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+/* navi links */
+nav ul li a {
+  font-family: "Ruigslay", serif;
+  font-size: 22px;
+  color: black;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* den sorte streg ved hover */
+header nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0%;
+  bottom: -4px; /* afstand under teksten */
+  width: 0;
+  height: 1.5px;
+  background-color: black;
+  transition: 0.3s ease;
+}
+/* Når man holder musen over */
+header nav li a:hover::after {
+  width: 100%;
+}
+
+/* Klikket/aktiv tilstand (lys beige farve) */
+header nav li a:active,
+header nav li a.active {
+  color: rgba(153, 136, 114, 0.7); /* #998872 med 70 % opacity */
+}
+
+/* evt. beholde lidt opacity på hover jeg du vil */
+header nav li a:hover {
+  color: black; /* bevarer sort */
+}
+
+/* !!!!! dropdown funktion herfra !!!!! */
+.dropdown {
+  position: relative;
+}
+/* selve dropdown boksen */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  background: #998872;
+  border-radius: 1em;
+  padding: 0;
+  left: -1.8em;
+}
+
+.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  padding: 10px 20px;
+  text-align: center;
+  border-top: 1px solid #c0b8a8;
+}
+
+.dropdown-menu li:first-child {
+  border-top: none;
+}
+
+/* FOOTER */
+.footer-section {
+  position: relative;
+  width: 100%;
+  border-top: 2px solid black;
+  z-index: -2;
+}
+.footer {
+  max-width: 800px;
+  text-align: left;
+  font-family: "ruwudu", serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #333333be;
+  z-index: 2;
+  position: relative;
+  padding: 1em;
+}

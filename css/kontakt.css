@@ -1,0 +1,231 @@
+.formel {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 50px;
+  width: 70%;
+}
+.h1,
+h2 {
+  font-family: "ruigslay", serif;
+  margin-top: 0;
+}
+.h1 {
+  font-size: 64px;
+  margin-bottom: 0%;
+}
+.mig {
+  color: #998872;
+}
+.sådan {
+  font-size: 32px;
+  max-width: 150px;
+  margin-left: 7.5em;
+  margin-right: auto;
+  text-align: left;
+}
+.udfyld {
+  font-family: "ruwudu", serif;
+  font-size: 18px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.border {
+  border-bottom: 2px solid black;
+  z-index: -1000;
+}
+.billedehøjre {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 400px;
+  height: auto;
+  z-index: 5;
+  transform: translate(55%, 20%);
+}
+.billedevenstre {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 400px;
+  height: auto;
+  z-index: 2;
+  transform: translate(-100%, 40%);
+}
+.organiskbillede {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 500px;
+  height: auto;
+  z-index: -1;
+  transform: translate(-30%, 50%);
+}
+/* Formel styling herfra */
+.formular {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 4em;
+  z-index: 1000;
+}
+/* Styling for at matche den lysebrune baggrund */
+.form-container form {
+  background-color: #cfc9b3; /* Vælg en farve, der matcher billedet */
+  padding: 20px;
+  border-radius: 22px; /* Lidt afrundede hjørner, hvis det ønskes */
+  max-width: 400px; /* Sørg for, at den ikke fylder hele skærmen */
+  margin: 0 auto; /* Centrerer formularen */
+  display: flex; /* Bruges til at stable felterne */
+  flex-direction: column;
+}
+
+/* Styling for input- og textarea-felterne */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 5px; /* Mindre mellemrum mellem felterne */
+  border: none; /* Fjern standardkant */
+  background-color: rgba(255, 255, 255, 0.4); /* Gør felterne let gennemsigtige/lyse */
+  box-sizing: border-box;
+  font-size: 16px;
+  /* Linje under teksten: Simulerer linjen i dit design */
+  border-bottom: 2px solid #b3a99c;
+  border-radius: 1em;
+  /* Farven fra dit billede ser ud til at være lysegrå, så man kan se placeholder-teksten */
+  color: #4a4a4a;
+}
+
+/* Fjern kant og baggrund fra Besked-feltet */
+.form-container textarea {
+  border-bottom: 1.5px solid #b4a89c;
+  margin-bottom: 20px;
+  resize: vertical; /* Tillad kun lodret skalering */
+}
+
+/* Styling af Send-knappen */
+.form-container button[type="submit"] {
+  background-color: #dff1f2; /* Lyseblå/grå farve som i billedet */
+  color: #4a4a4a;
+  padding: 10px 20px;
+  border: 1px solid #c7c7c7;
+  border-radius: 20px; /* Meget afrundede hjørner */
+  cursor: pointer;
+  font-size: 16px;
+  align-self: center; /* Centrer knappen */
+  width: 150px; /* Juster bredden */
+}
+
+.form-container button[type="submit"]:hover {
+  background-color: #d8dbd5;
+}
+
+/* Skjul de formelle labels for at bruge placeholder-teksten som den primære tekst */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+/* # kan bruges en gang pr side og dets betydning 
+er målrettet et enkelt unikt element på hele siden. dette kaldes for en ID selector.
+I mit tilfælde bruger javascript-kode specifikt "document.getelementbyId("sucessBesked)". Derfor kræves der ID for at finde mit element i HTML
+Succesbeskeden er en engangsbesked, der kun vises et sted på siden. Den er derfor et unikt element, hvilket gøre et id (#) til et semantisk og funktionelt brug */
+#succesBesked {
+  display: none;
+  text-align: center;
+  padding: 15px;
+  background-color: rgb(247 235 193);
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10em;
+  margin-bottom: 10em;
+  border-radius: 20px;
+  font-family: "ruwudu", serif;
+}
+/* ================================================= */
+/* === MOBILE OG TABLET JUSTERINGER (MAX-WIDTH: 768PX) === */
+/* ================================================= */
+@media screen and (max-width: 768px) {
+  /* === 1. Overordnet Formular-container (.formel) === */
+  .header {
+    padding: 10px 20px;
+  }
+  .header {
+    padding: 10px 1px;
+  }
+  nav {
+    z-index: 100;
+  }
+  nav ul {
+    gap: 20px;
+  }
+  nav ul li a {
+    font-size: 18px;
+  }
+  .logo a {
+    font-size: 30px;
+  }
+  .formel {
+    width: 95%; /* Lad containeren fylde næsten hele skærmen */
+    padding: 20px 0; /* Reducer top/bund padding, fjern side-padding */
+  }
+
+  /* === 2. Tekst og Overskrifter Justering === */
+  .h1 {
+    font-size: 44px; /* Reducer stor overskrift */
+  }
+  .sådan {
+    font-size: 24px; /* Reducer mindre overskrift */
+    max-width: 30%; /* Fjern fast bredde */
+    margin-left: 2.8em; /* Centrer teksten */
+    text-align: left; /* Centrer teksten i containeren */
+  }
+  .udfyld {
+    max-width: 95%; /* Lad teksten fylde næsten hele skærmen */
+    padding: 0 10px; /* Lidt luft i siderne */
+  }
+
+  /* === 3. Formularblokken (.formular / .form-container) === */
+  .formular,
+  .form-container form {
+    max-width: 95%; /* Lad formularen fylde mere af containeren */
+    padding: 15px; /* Reducer intern padding */
+    margin-bottom: 3em;
+  }
+
+  /* === 4. Dekorative Billeder (VIGTIGT: Fjerner overløb) === */
+
+  /* Skjul de store side-billeder, da de skaber vandret scroll */
+  .billedehøjre,
+  .billedevenstre {
+    display: none;
+  }
+
+  /* Gør det store organiske billede mindre og flyt det tættere på kanten */
+  .organiskbillede {
+    width: 300px; /* Reducer størrelsen */
+    /* Nulstil transformationen, så det ikke rager for langt ud i siden/bunden */
+    transform: translate(0, 0);
+    right: -100px; /* Placer det delvist uden for skærmen, men kontrolleret */
+    bottom: -50px; /* Flyt det lidt op, hvis det var for langt nede */
+  }
+  /* === 5. Knapper og Input === */
+  .form-container button[type="submit"] {
+    width: 100%; /* Lad knappen fylde hele formularens bredde for mobilvenlighed */
+  }
+
+  #succesBesked {
+    max-width: 90%;
+    margin-top: 5em; /* Reducer top/bund margin */
+    margin-bottom: 5em;
+  }
+}

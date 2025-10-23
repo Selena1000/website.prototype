@@ -1,0 +1,270 @@
+.hero-section {
+  position: relative;
+  min-height: 65vh;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+/* justify content centrer horisontalt og align items centrer vertikalt */
+
+/* styling af det store baggrundsbillede */
+.hero-background-image {
+  max-width: 660px;
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -10;
+}
+/* tekst, knap og billede */
+.hero-content {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* styling af ai hovede i hero content */
+.ai-head-image {
+  width: 250px;
+  height: auto;
+  margin-top: -80px;
+  margin-bottom: 10px;
+}
+.ai-title {
+  font-family: "ruigslay", serif;
+  font-size: 50px;
+  color: #000000;
+  margin-bottom: 0;
+  margin-top: 1em;
+}
+
+.ai-sub {
+  font-family: "ruigslay", serif;
+  font-size: 30px;
+  color: #000000;
+  margin-top: 0;
+  width: 500px;
+  margin-bottom: 1em;
+}
+/* CTA knap */
+.cta-knap {
+  background-color: #a07a59;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  padding: 15px 30px;
+  margin-top: -70px;
+  border-radius: 50px;
+  font-family: "ruigslay", serif;
+  font-size: 20px;
+  box-shadow: 0 10px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+.cta-knap:hover {
+  background-color: #ffead0;
+  transition: background-color 0.3s ease;
+}
+
+/* Nederste halvdel af siden herfra*/
+
+.ai-section2 {
+  border-bottom: 1.5px solid black;
+  border-top: 1.5px solid black;
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 20px;
+  text-align: center;
+  padding: 20px;
+}
+
+.intro-text {
+  font-family: "ruwudu", serif;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  text-align: left;
+}
+
+.text1,
+.text2 {
+  font-family: "ruwudu", serif;
+  font-size: 18px;
+  /* line-height: 1.7; */
+}
+
+.text1,
+.text2 {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+}
+.ai-hoved {
+  text-align: center;
+}
+
+.ai-hoved2 {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 5em;
+  max-height: 350px;
+  margin: 0 auto;
+}
+
+.section3 {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 40px;
+  text-align: center;
+}
+.outtro {
+  width: 60%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footerbillede {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 400px;
+  height: auto;
+  z-index: -1;
+  transform: translate(50%, 50%);
+}
+/* ================================================= */
+/* === MOBILE OG TABLET JUSTERINGER (MAX-WIDTH: 768PX) === */
+/* ================================================= */
+@media screen and (max-width: 768px) {
+  /* === 1. OVERORDNEDE JUSTERINGER === */
+  .header {
+    padding: 10px 20px;
+  }
+  nav {
+    z-index: 100;
+  }
+  nav ul {
+    gap: 20px;
+  }
+  nav ul li a {
+    font-size: 18px;
+  }
+  .logo a {
+    font-size: 30px;
+  }
+
+  /* Giver en lille polstring på siden for at erstatte body padding */
+  .header,
+  .ai-section2,
+  .section3,
+  .footer {
+    width: 90%; /* Gør containere bredere */
+    max-width: none; /* Fjern maksimal bredde for at lade den fylde 90% */
+    margin: 0 auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* === 2. HERO-SEKTION JUSTERINGER (for LCP) === */
+
+  .hero-section {
+    min-height: 70vh; /* Reducer højden, så indholdet kommer hurtigere til syne */
+    width: 100%; /* Lad den fylde hele skærmen (inden for body's margins) */
+  }
+
+  /* Reducer størrelsen på det store baggrundsbillede */
+  .hero-background-image {
+    max-width: 90%; /* Lad den skalere med skærmen */
+  }
+
+  /* Justering af indholdsposition */
+  .hero-content {
+    top: 50%; /* Juster centreringen */
+    width: 90%;
+  }
+
+  /* Reducer AI hoved billedet og faste bredder */
+  .ai-head-image {
+    width: 180px;
+    margin-top: -10em; /* Fjern evt. negativ margin, hvis det skaber problemer */
+  }
+  .ai-title {
+    font-size: 3em; /* Reducer fontstørrelsen */
+  }
+  .ai-sub {
+    font-size: 1.5em; /* Reducer fontstørrelsen */
+    width: 100%; /* Fjern fast bredde (500px) */
+    margin-bottom: 6em;
+  }
+  .cta-knap {
+    padding: 12px 25px;
+    font-size: 18px;
+    margin-top: -20px; /* Reducer negativ margin */
+  }
+
+  /* === 3. GRIDS & TEKST JUSTERINGER === */
+
+  /* Stabling af din 3-kolonners Grid */
+  .grid_1-1-1 {
+    grid-template-columns: 1fr; /* Skift til 1 kolonne */
+    gap: 10px;
+    text-align: center; /* Centrer teksten når den er stablet */
+  }
+
+  .ai-hoved2 {
+    max-height: 250px;
+  }
+
+  .intro-text,
+  .outtro {
+    max-width: 100%; /* Fjern fast bredde (800px) og lad den fylde ud */
+    width: 95%;
+  }
+
+  /* === 4. FOOTER JUSTERINGER === */
+
+  /* Gør det dekorative footerbillede mindre på mobil */
+  .footerbillede {
+    width: 200px; /* Halver bredden for mobil */
+  }
+}

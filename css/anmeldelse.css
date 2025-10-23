@@ -1,0 +1,301 @@
+.anmeldelse-section {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1.5px solid black;
+  width: 65%;
+}
+.anmeldelse-h2 {
+  color: black;
+  text-decoration: none;
+  font-family: "ruigslay", serif;
+  font-size: 40px;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.anmeldelse-tekst {
+  width: 60%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.mening {
+  position: relative;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.men {
+  width: 75%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0;
+}
+.når {
+  width: 72%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.hvis {
+  width: 49%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1em;
+  margin-bottom: 0;
+}
+.hvis2 {
+  width: 49%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0.2em;
+}
+.organisk {
+  position: relative;
+}
+.organisk2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 350px;
+  height: auto;
+  z-index: 1;
+  transform: translate(-55%, -70%);
+}
+.ai-turist {
+  position: relative;
+  width: 103%;
+  padding: 0;
+}
+.ai-turist2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  height: auto;
+  z-index: 1;
+  transform: translate(-20%, 110%);
+}
+
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 0.4fr 0.5fr;
+  gap: 40px;
+  align-items: center;
+  text-align: left;
+}
+
+.ai-apps {
+  text-align: center;
+}
+.ai-apps2 {
+  max-width: 100%;
+  height: auto;
+  width: auto;
+  display: block;
+  border-radius: 5em;
+  max-height: 500px;
+  margin: 0 auto;
+}
+
+.chatgpt,
+.gemini {
+  width: 75%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: "ruwudu", serif;
+  font-weight: 400;
+  line-height: 30px;
+  word-wrap: break-word;
+  text-shadow: 1px 0px 10px rgba(153, 136, 114, 0.72);
+  margin-left: auto;
+  margin-right: auto;
+}
+.chatgpt {
+  margin-bottom: 1.5em;
+}
+
+.footerbillede {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  height: auto;
+  z-index: 1;
+  transform: translate(30%, 30%);
+}
+/* ================================================= */
+/* === MOBILE OG TABLET JUSTERINGER (MAX-WIDTH: 768PX) === */
+/* ================================================= */
+@media screen and (max-width: 768px) {
+  /* === 1. Overordnede Sektioner og Tekstcontainere === */
+
+  .header {
+    padding: 10px 20px;
+  }
+
+  nav {
+    z-index: 100;
+  }
+  nav ul {
+    gap: 20px;
+  }
+  nav ul li a {
+    font-size: 18px;
+  }
+  .logo a {
+    font-size: 30px;
+  }
+
+  /* Gør hovedsektionen bredere for bedre udnyttelse af pladsen */
+  .anmeldelse-section,
+  .mening {
+    width: 95%; /* Gå fra 65% til 95% */
+    padding: 10px;
+  }
+  .mening {
+    padding-bottom: 5em;
+  }
+
+  /* Gør alle tekstblokke responsive og fjern faste bredder */
+  .anmeldelse-tekst,
+  .men,
+  .når,
+  .hvis,
+  .hvis2,
+  .chatgpt,
+  .gemini {
+    width: 95%; /* Lad dem fylde næsten hele skærmen */
+    /* Fjern alle faste margins for at sikre centrering */
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center; /* Behold left-align for bedre mobil læsning */
+  }
+
+  /* Juster top- og bundmargen for stablede elementer */
+  .når {
+    margin-top: 1em;
+  }
+  .hvis,
+  .hvis2 {
+    width: 95%; /* Sætter dem til fuld bredde i stedet for 49% */
+    margin-top: 1em;
+  }
+
+  /* === 2. Grid-Layout Stabling === */
+
+  /* Stabler 2-kolonners Grid til 1 kolonne på mobil */
+  .grid_1-1 {
+    grid-template-columns: 1fr 1fr; /* Skift fra 0.4fr 0.5fr til 1 kolonne */
+    gap: 10px;
+  }
+
+  /* Sikrer at billedet i Grid'en skalerer */
+  .ai-apps2 {
+    max-height: 300px; /* Reducer maks. højde */
+  }
+
+  /* === 3. Dekorativ Billedstyring (Fjern Scroll) === */
+
+  /* Skjul eller minimer sidebilleder, der forårsager vandret scroll */
+
+  /* Den øverste organiske form */
+  .organisk2 {
+    position: absolute;
+    width: 200px;
+    z-index: -1;
+    padding-top: 45em;
+  }
+
+  /* Turistbilledet (nederste højre hjørne) */
+  .ai-turist2 {
+    width: 150px; /* Reducer størrelsen */
+    transform: translate(30%, 30%); /* Træk det ind fra kanten */
+    right: 0;
+    bottom: 0;
+  }
+
+  /* Footer billedet */
+  .footerbillede {
+    width: 200px; /* Reducer størrelsen */
+    transform: translate(0, 0); /* Nulstil translation, træk ind i viewport */
+    right: -50px; /* Placer kontrolleret uden for skærmen */
+    bottom: -50px;
+    z-index: -1;
+  }
+
+  /* Sikrer at den ydre container ikke skaber problemer */
+  .ai-turist {
+    width: 100%;
+  }
+
+  /* === 4. Fontstørrelser Justering === */
+
+  .anmeldelse-h2 {
+    font-size: 30px; /* Reducer stor overskrift */
+  }
+}
